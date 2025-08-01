@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MyApps-Azure\\BlobStrorageExample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3EDB47D9-BCFD-4C8E-A612-2BAA3EDA7513}|BlobStrorageExample\\BlobStrorageExample.csproj|c:\\myapps-azure\\blobstrorageexample\\blobstrorageexample\\blobstroageexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EDB47D9-BCFD-4C8E-A612-2BAA3EDA7513}|BlobStrorageExample\\BlobStrorageExample.csproj|solutionrelative:blobstrorageexample\\blobstroageexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EDB47D9-BCFD-4C8E-A612-2BAA3EDA7513}|BlobStrorageExample\\BlobStrorageExample.csproj|c:\\myapps-azure\\blobstrorageexample\\blobstrorageexample\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3EDB47D9-BCFD-4C8E-A612-2BAA3EDA7513}|BlobStrorageExample\\BlobStrorageExample.csproj|solutionrelative:blobstrorageexample\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EDB47D9-BCFD-4C8E-A612-2BAA3EDA7513}|BlobStrorageExample\\BlobStrorageExample.csproj|c:\\myapps-azure\\blobstrorageexample\\blobstrorageexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EDB47D9-BCFD-4C8E-A612-2BAA3EDA7513}|BlobStrorageExample\\BlobStrorageExample.csproj|solutionrelative:blobstrorageexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\MyApps-Azure\\BlobStrorageExample\\BlobStrorageExample\\Program.cs",
+              "RelativeDocumentMoniker": "BlobStrorageExample\\Program.cs",
+              "ToolTip": "C:\\MyApps-Azure\\BlobStrorageExample\\BlobStrorageExample\\Program.cs",
+              "RelativeToolTip": "BlobStrorageExample\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T06:18:48.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "local.settings.json",
+              "DocumentMoniker": "C:\\MyApps-Azure\\BlobStrorageExample\\BlobStrorageExample\\local.settings.json",
+              "RelativeDocumentMoniker": "BlobStrorageExample\\local.settings.json",
+              "ToolTip": "C:\\MyApps-Azure\\BlobStrorageExample\\BlobStrorageExample\\local.settings.json",
+              "RelativeToolTip": "BlobStrorageExample\\local.settings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-24T06:18:34.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BlobStroageExample.cs",
+              "DocumentMoniker": "C:\\MyApps-Azure\\BlobStrorageExample\\BlobStrorageExample\\BlobStroageExample.cs",
+              "RelativeDocumentMoniker": "BlobStrorageExample\\BlobStroageExample.cs",
+              "ToolTip": "C:\\MyApps-Azure\\BlobStrorageExample\\BlobStrorageExample\\BlobStroageExample.cs",
+              "RelativeToolTip": "BlobStrorageExample\\BlobStroageExample.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T06:18:32.278Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
